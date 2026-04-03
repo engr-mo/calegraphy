@@ -1,0 +1,52 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700;900&display=swap');
+
+body {
+  font-family: 'Montserrat', sans-serif;
+  background: #f7f7f7;
+}
+.hero-section {
+  min-height: 90vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background: linear-gradient(180deg, #f7bf03 0%, #f4b200 50%, #f2ad00 100%);
+  position: relative;
+  overflow: hidden;
+}
+.background-overlay {
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(circle at 30% 30%, rgba(255,255,255,0.25) 0%, rgba(255,255,255,0) 55%),
+                    radial-gradient(circle at 70% 70%, rgba(0,0,0,0.12) 0%, rgba(0,0,0,0) 50%);
+  pointer-events: none;
+}
+.hero-section .container,
+.hero-section nav {
+  z-index: 1;
+  position: relative;
+}
+.navbar {
+  background: rgba(0,0,0,0.2);
+}
+.section-white { background: #fff; }
+.section-blue { background: #1295b9; }
+.section-light { background: #f3f3f3; }
+.content-bar {
+  background-color: #ffffff;
+  border: 1px solid #dee2e6;
+  border-radius: 12px;
+}
+.feature { background: #f8f9fa; }
+.feature img { width: 80px; height: 80px; object-fit: cover; }
+.wave-down {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  height: 50px;
+  background: linear-gradient(to bottom, rgba(18,149,185,0) 0%, #f3f3f3 100%);
+}
+#downloadBtn { min-width: 220px; }
+@media (max-width: 768px) {
+  .hero-section { min-height: 70vh; }
+  .display-3 { font-size: 2.6rem; }
+}
